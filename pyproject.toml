@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cleanmytv"
+version = "0.1.0"
+description = "Find TVs on your local network and apply a clean, accurate picture preset."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.optional-dependencies]
+lg = ["bscpylgtv>=0.5"]
+dev = ["pytest"]
+
+[project.scripts]
+cleanmytv = "cleanmytv.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["cleanmytv*"]
