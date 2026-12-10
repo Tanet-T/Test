@@ -1,0 +1,6 @@
+{
+  "baseUrl": "http://localhost:4100",
+  "startPath": "/",
+  "dataDir": ".wx",
+  "auth": { "auth0Hosts": ["127.0.0.1:4101"] }
+}
