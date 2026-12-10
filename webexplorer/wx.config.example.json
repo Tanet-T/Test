@@ -1,0 +1,34 @@
+{
+  "baseUrl": "https://staging.your-app.com",
+  "startPath": "/",
+  "allowedHosts": [],
+  "dataDir": ".wx",
+  "headless": true,
+  "auth": {
+    "auth0Hosts": ["login.your-app.com"],
+    "loginButtonText": "Log in",
+    "loggedInSelector": null,
+    "usernameEnv": "WX_USERNAME",
+    "passwordEnv": "WX_PASSWORD",
+    "totpSecretEnv": "WX_TOTP_SECRET"
+  },
+  "explore": {
+    "maxStates": 60,
+    "maxActionsPerState": 40,
+    "samePatternLimit": 2,
+    "settleMs": 600,
+    "fillForms": true,
+    "keepQueryParams": [],
+    "denyPatterns": ["log ?out", "sign ?out", "ออกจากระบบ", "delete", "remove", "ลบ", "deactivate", "unsubscribe", "ยกเลิกบัญชี"],
+    "formData": { "email": "qa.tester@example.com", "phone": "0812345678" }
+  },
+  "test": {
+    "journeys": true,
+    "edges": true,
+    "failOnConsoleError": true,
+    "failOnPageError": true,
+    "failOnHttp5xx": true,
+    "failOnHttp4xxPage": true,
+    "ignoreConsolePatterns": ["Download the React DevTools"]
+  }
+}

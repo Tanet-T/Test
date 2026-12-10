@@ -45,3 +45,7 @@ Preset: `cinema` (ห้องมืด/ดูหนัง), `bright-room` (ก�
 pip install -e '.[dev]'
 pytest
 ```
+
+---
+
+ใน repo นี้ยังมี [`webexplorer/`](webexplorer/README.md): เครื่องมือที่ล็อกอินผ่าน Auth0 แล้วเรียนรู้เว็บแอปเอง (กดทุกปุ่ม จำว่าไปไหน) แล้วใช้ทดสอบก่อนปล่อยให้ผู้ใช้
